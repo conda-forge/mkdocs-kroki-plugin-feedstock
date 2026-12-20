@@ -1,5 +1,5 @@
 context:
-  version: "1.8.0"
+  version: "1.9.0"
 
 package:
   name: mkdocs-kroki-plugin
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mkdocs-kroki-plugin/mkdocs_kroki_plugin-${{ version }}.tar.gz
-  sha256: 63a4b4e2fc83be58d3d116b8366532c05dfa6bbfa69d0e9ad7683a0b753f5b4c
+  sha256: e81de865a42bcaf5db201f09f5b7ec14a3186a89b0b28bf213b40a15875be30e
 
 build:
   number: 0
